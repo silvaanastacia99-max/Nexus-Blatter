@@ -822,27 +822,7 @@ era>1.4){
  const atras=new THREE.Vector3(0,5,-9);
  atras.applyAxisAngle(new THREE.Vector3(0,1,0),jogador.rotation.y);
  const cameraPos=jogador.position.clone().add(atras);
- camera.position.lerp(cameraPos,Math.min(1,dt*5));
- camera.lookAt(alvoCamera);
-}
-
-function animar(){
- requestAnimationFrame(animar);
- const dt=Math.min(relogio.getDelta(),.04);
- atualizar(dt);
- renderer.render(cena,camera);
-}
-animar();
-
-addEventListener('resize',()=>{
- camera.aspect=innerWidth/innerHeight;
- camera.updateProjectionMatrix();
- renderer.setSize(innerWidth,innerHeight);
-});
-</script>
-</body>
-</html>
-<html lang="pt-BR">
+ camera.position.lerp(cameraPos,Math.min(1,dt*5
 <head><!DOCTYPE html>
 <html lang="pt-BR">
 <head>
